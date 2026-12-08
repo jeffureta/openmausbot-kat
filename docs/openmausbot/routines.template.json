@@ -1,0 +1,20 @@
+{
+  "routines": [
+    {
+      "id": "kat-weekly-audit",
+      "name": "Weekly GitHub Portfolio Audit",
+      "schedule": "0 9 * * 1",
+      "command": "python3 -m katctl audit --owner <GITHUB_OWNER>",
+      "mode": "read-only",
+      "description": "Runs a non-mutating AuditScore check across all owned repositories every Monday at 09:00."
+    },
+    {
+      "id": "kat-draft-polish-digest",
+      "name": "Polish Draft Digest",
+      "schedule": "0 10 * * 5",
+      "command": "python3 -m katctl --mock polish <OWNER>/<REPO>",
+      "mode": "draft",
+      "description": "Generates a PolishDraft preview for review without applying live changes."
+    }
+  ]
+}
