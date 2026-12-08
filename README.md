@@ -97,7 +97,8 @@ python3 -m unittest discover -s tests -v
 ```
 
 <!-- kat:coffee:start -->
-## Support
+### Buy Me a Coffee
 
-If you find `openmausbot-kat` useful, consider supporting its development via `.github/FUNDING.yml` (configured with your own Stripe Payment Link or PayPal.Me URL).
+- [Stripe](https://buy.stripe.com/fZu5kD4IrgmI6ss2Jt0Ba00)
+- [PayPal](https://paypal.me/jeffureta)
 <!-- kat:coffee:end -->
